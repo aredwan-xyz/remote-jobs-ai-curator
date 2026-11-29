@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-11-28 -->
-**Latest listings: [Saturday, 2026-11-28](jobs/2026-11-28.md)** - 316 remote tech jobs
+<!-- auto-updated: 2026-11-29 -->
+**Latest listings: [Sunday, 2026-11-29](jobs/2026-11-29.md)** - 354 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Principal AI translation architect 200 languages Rust](https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249) | Travoom | AI / ML | RemoteOK |
+| [Senior Product Manager, Custody](https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241) | Paxos | Product & Design | RemoteOK |
+| [Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239) | Vultr | Engineering | RemoteOK |
+| [Senior Full-stack Engineer (React/Node) (Backend-Focuse…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238) | Truelogic Software | Backend | RemoteOK |
+| [Senior Data Engineer - Real Estate](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237) | Truelogic Software | Data | RemoteOK |
+| [Senior Data Engineer - Real Estate - Brazil](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236) | Truelogic Software | Data | RemoteOK |
+| [Lead Product Manager, Financial Institutions](https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235) | TRM Labs | Product & Design | RemoteOK |
+| [Senior Product Manager, Offers & Loyalty Partnerships](https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234) | Hopper | Product & Design | RemoteOK |
+| [Data Scientist, Enterprise Analytics](https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232) | GitLab | AI / ML | RemoteOK |
 | [Senior Data Engineer](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229) | Lemon.io | Data | RemoteOK |
-| [Senior Software Engineer](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212) | 3Y Health | Engineering | RemoteOK |
-| [Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211) | Sardine | Backend | RemoteOK |
-| [Senior Software Developer](https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202) | Loopio Inc. | Engineering | RemoteOK |
-| [Senior Frontend Engineer](https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187) | LastPass | Frontend | RemoteOK |
-| [Senior iOS Engineer, Foundations](https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-foundations-raya-1138180) | Raya | Mobile | RemoteOK |
-| [Android Developer](https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176) | Airalo | Mobile | RemoteOK |
-| [Regional Account Manager - Canada (Technical/Cybersecur…](https://remoteOK.com/remote-jobs/remote-regional-account-manager-canada-technical-cybersecurity-zimperium-1138136) | zimperium | Security | RemoteOK |
-| [Operations Expert with Python for AI Supply Chain Task …](https://remoteOK.com/remote-jobs/remote-operations-expert-with-python-for-ai-supply-chain-task-design-toptal-1137690) | Toptal | AI / ML | RemoteOK |
-| [AI Content Reviewer Video Annotation](https://remoteOK.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686) | iMerit | AI / ML | RemoteOK |
 
-_🔄 Updated daily · [View all 316 jobs →](jobs/2026-11-28.md)_
+_🔄 Updated daily · [View all 354 jobs →](jobs/2026-11-29.md)_
 <!-- LATEST-END -->
 
 ---
