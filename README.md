@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-11-29 -->
-**Latest listings: [Sunday, 2026-11-29](jobs/2026-11-29.md)** - 354 remote tech jobs
+<!-- auto-updated: 2026-11-30 -->
+**Latest listings: [Monday, 2026-11-30](jobs/2026-11-30.md)** - 370 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339) | Veremark | Data | RemoteOK |
+| [Principal Backend Architect â Rust & Distributed Syst…](https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338) | Travoom | Backend | RemoteOK |
+| [Senior Product Designer - Travel & Hospitality](https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334) | Truelogic Software | Product & Design | RemoteOK |
+| [Senior Full-Stack Engineer (React/Next.js) - Media Prod…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333) | Truelogic Software | Full-Stack | RemoteOK |
+| [Senior Full-stack Engineer (Python/React) - Advertising](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332) | Truelogic Software | Full-Stack | RemoteOK |
 | [Principal AI translation architect 200 languages Rust](https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249) | Travoom | AI / ML | RemoteOK |
 | [Senior Product Manager, Custody](https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241) | Paxos | Product & Design | RemoteOK |
 | [Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239) | Vultr | Engineering | RemoteOK |
 | [Senior Full-stack Engineer (React/Node) (Backend-Focuse…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238) | Truelogic Software | Backend | RemoteOK |
 | [Senior Data Engineer - Real Estate](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237) | Truelogic Software | Data | RemoteOK |
-| [Senior Data Engineer - Real Estate - Brazil](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236) | Truelogic Software | Data | RemoteOK |
-| [Lead Product Manager, Financial Institutions](https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235) | TRM Labs | Product & Design | RemoteOK |
-| [Senior Product Manager, Offers & Loyalty Partnerships](https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234) | Hopper | Product & Design | RemoteOK |
-| [Data Scientist, Enterprise Analytics](https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232) | GitLab | AI / ML | RemoteOK |
-| [Senior Data Engineer](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229) | Lemon.io | Data | RemoteOK |
 
-_🔄 Updated daily · [View all 354 jobs →](jobs/2026-11-29.md)_
+_🔄 Updated daily · [View all 370 jobs →](jobs/2026-11-30.md)_
 <!-- LATEST-END -->
 
 ---
