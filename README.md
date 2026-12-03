@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-02 -->
-**Latest listings: [Wednesday, 2026-12-02](jobs/2026-12-02.md)** - 388 remote tech jobs
+<!-- auto-updated: 2026-12-03 -->
+**Latest listings: [Thursday, 2026-12-03](jobs/2026-12-03.md)** - 406 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [AI Product Marketing Lead](https://remoteOK.com/remote-jobs/remote-ai-product-marketing-lead-nielseniq-1138444) | NielsenIQ | AI / ML | RemoteOK |
+| [Version2.ai Business Development Representative](https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443) | Givzey | AI / ML | RemoteOK |
+| [Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442) | Ontrac Solutions | Full-Stack | RemoteOK |
+| [Senior Applied AI Specialist](https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431) | LaunchDarkly | AI / ML | RemoteOK |
+| [Software Engineer, Financial Operations Engineering](https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423) | Warner Music Group | Engineering | RemoteOK |
+| [Staff Product Designer, Design Systems](https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411) | Luxury Presence | Product & Design | RemoteOK |
+| [Staff Data Scientist - Core Revenue Retention](https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381) | HighLevel | AI / ML | RemoteOK |
 | [Software Engineer in Test](https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373) | Veeva Systems | Engineering | RemoteOK |
 | [Intermediate Backend Engineer](https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367) | GitLab | Backend | RemoteOK |
 | [Principal AI Architect â OleOle](https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353) | Travoom | AI / ML | RemoteOK |
-| [Data Analyst - Platform Migration](https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339) | Veremark | Data | RemoteOK |
-| [Principal Backend Architect â Rust & Distributed Syst…](https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338) | Travoom | Backend | RemoteOK |
-| [Senior Full-Stack Engineer (React/Next.js) - Media Prod…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333) | Truelogic Software | Full-Stack | RemoteOK |
-| [Senior Full-stack Engineer (Python/React) - Advertising](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332) | Truelogic Software | Full-Stack | RemoteOK |
-| [Principal AI translation architect 200 languages Rust](https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249) | Travoom | AI / ML | RemoteOK |
-| [Senior Product Manager, Custody](https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241) | Paxos | Product & Design | RemoteOK |
-| [Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239) | Vultr | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 388 jobs →](jobs/2026-12-02.md)_
+_🔄 Updated daily · [View all 406 jobs →](jobs/2026-12-03.md)_
 <!-- LATEST-END -->
 
 ---
