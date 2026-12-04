@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-03 -->
-**Latest listings: [Thursday, 2026-12-03](jobs/2026-12-03.md)** - 406 remote tech jobs
+<!-- auto-updated: 2026-12-04 -->
+**Latest listings: [Friday, 2026-12-04](jobs/2026-12-04.md)** - 409 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
-| [AI Product Marketing Lead](https://remoteOK.com/remote-jobs/remote-ai-product-marketing-lead-nielseniq-1138444) | NielsenIQ | AI / ML | RemoteOK |
+| [Senior Mainframe Systems Programmer - Network](https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498) | Ensono | Engineering | RemoteOK |
+| [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497) | Sermo | AI / ML | RemoteOK |
+| [Senior AI Engineer - Grafana AI/ML | Germany | Remote](https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496) | Grafana Labs | AI / ML | RemoteOK |
+| [Staff Software Engineer](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495) | Freenome | Engineering | RemoteOK |
+| [Senior iOS Engineer, Core Engagement](https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483) | Raya | Mobile | RemoteOK |
+| [Senior Machine Learning Engineer, Personalization](https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452) | Spotify | AI / ML | RemoteOK |
+| [Security Engineer - Incident Management](https://remoteOK.com/remote-jobs/remote-security-engineer-incident-management-spotify-1138451) | Spotify | Security | RemoteOK |
 | [Version2.ai Business Development Representative](https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443) | Givzey | AI / ML | RemoteOK |
 | [Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442) | Ontrac Solutions | Full-Stack | RemoteOK |
-| [Senior Applied AI Specialist](https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431) | LaunchDarkly | AI / ML | RemoteOK |
 | [Software Engineer, Financial Operations Engineering](https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423) | Warner Music Group | Engineering | RemoteOK |
-| [Staff Product Designer, Design Systems](https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411) | Luxury Presence | Product & Design | RemoteOK |
-| [Staff Data Scientist - Core Revenue Retention](https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381) | HighLevel | AI / ML | RemoteOK |
-| [Software Engineer in Test](https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373) | Veeva Systems | Engineering | RemoteOK |
-| [Intermediate Backend Engineer](https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367) | GitLab | Backend | RemoteOK |
-| [Principal AI Architect â OleOle](https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353) | Travoom | AI / ML | RemoteOK |
 
-_🔄 Updated daily · [View all 406 jobs →](jobs/2026-12-03.md)_
+_🔄 Updated daily · [View all 409 jobs →](jobs/2026-12-04.md)_
 <!-- LATEST-END -->
 
 ---
