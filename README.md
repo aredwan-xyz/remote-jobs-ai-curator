@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-04 -->
-**Latest listings: [Friday, 2026-12-04](jobs/2026-12-04.md)** - 409 remote tech jobs
+<!-- auto-updated: 2026-12-05 -->
+**Latest listings: [Saturday, 2026-12-05](jobs/2026-12-05.md)** - 451 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
-| [Senior Mainframe Systems Programmer - Network](https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498) | Ensono | Engineering | RemoteOK |
-| [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497) | Sermo | AI / ML | RemoteOK |
-| [Senior AI Engineer - Grafana AI/ML | Germany | Remote](https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496) | Grafana Labs | AI / ML | RemoteOK |
-| [Staff Software Engineer](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495) | Freenome | Engineering | RemoteOK |
-| [Senior iOS Engineer, Core Engagement](https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483) | Raya | Mobile | RemoteOK |
-| [Senior Machine Learning Engineer, Personalization](https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452) | Spotify | AI / ML | RemoteOK |
-| [Security Engineer - Incident Management](https://remoteOK.com/remote-jobs/remote-security-engineer-incident-management-spotify-1138451) | Spotify | Security | RemoteOK |
-| [Version2.ai Business Development Representative](https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443) | Givzey | AI / ML | RemoteOK |
-| [Senior Full Stack Software Engineer â Java & GCP](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442) | Ontrac Solutions | Full-Stack | RemoteOK |
-| [Software Engineer, Financial Operations Engineering](https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423) | Warner Music Group | Engineering | RemoteOK |
+| [Technical Product Manager](https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573) | Miratech | Product & Design | RemoteOK |
+| [Product Designer - Remote](https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569) | TermGrid | Product & Design | RemoteOK |
+| [Associate Product Manager, Media Solutions](https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565) | Avery Dennison | Product & Design | RemoteOK |
+| [Product Manager, Media Solutions](https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563) | Avery Dennison | Product & Design | RemoteOK |
+| [Principal Software Engineer, Runtime (Seattle Preferred…](https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559) | Docker | Engineering | RemoteOK |
+| [Software Engineer, Developer Relations](https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556) | Vultr | Engineering | RemoteOK |
+| [Senior Data Scientist, Platform](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547) | Coinbase | AI / ML | RemoteOK |
+| [Sr DevOps Engineer](https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546) | BeyondTrust | DevOps / Infra | RemoteOK |
+| [Senior Backend Engineer, Core Engagement](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533) | Raya | Backend | RemoteOK |
+| [Infrastructure Engineer](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532) | Maximum Technologies, Inc. | DevOps / Infra | RemoteOK |
 
-_🔄 Updated daily · [View all 409 jobs →](jobs/2026-12-04.md)_
+_🔄 Updated daily · [View all 451 jobs →](jobs/2026-12-05.md)_
 <!-- LATEST-END -->
 
 ---
