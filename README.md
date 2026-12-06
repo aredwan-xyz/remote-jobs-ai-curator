@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-05 -->
-**Latest listings: [Saturday, 2026-12-05](jobs/2026-12-05.md)** - 451 remote tech jobs
+<!-- auto-updated: 2026-12-06 -->
+**Latest listings: [Sunday, 2026-12-06](jobs/2026-12-06.md)** - 468 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [QA Lead, AI Quality Engineering](https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629) | Urrly | AI / ML | RemoteOK |
+| [Product Manager](https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626) | EULER | Product & Design | RemoteOK |
+| [Senior Back-End Java Engineer (CX domain)](https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619) | Miratech | Backend | RemoteOK |
+| [Site Reliability Engineer (AWS & GCP)](https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618) | Miratech | DevOps / Infra | RemoteOK |
+| [Principal Product Manager - ClickStack](https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599) | ClickHouse | Product & Design | RemoteOK |
 | [Technical Product Manager](https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573) | Miratech | Product & Design | RemoteOK |
 | [Product Designer - Remote](https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569) | TermGrid | Product & Design | RemoteOK |
 | [Associate Product Manager, Media Solutions](https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565) | Avery Dennison | Product & Design | RemoteOK |
 | [Product Manager, Media Solutions](https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563) | Avery Dennison | Product & Design | RemoteOK |
 | [Principal Software Engineer, Runtime (Seattle Preferred…](https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559) | Docker | Engineering | RemoteOK |
-| [Software Engineer, Developer Relations](https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556) | Vultr | Engineering | RemoteOK |
-| [Senior Data Scientist, Platform](https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547) | Coinbase | AI / ML | RemoteOK |
-| [Sr DevOps Engineer](https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546) | BeyondTrust | DevOps / Infra | RemoteOK |
-| [Senior Backend Engineer, Core Engagement](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533) | Raya | Backend | RemoteOK |
-| [Infrastructure Engineer](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532) | Maximum Technologies, Inc. | DevOps / Infra | RemoteOK |
 
-_🔄 Updated daily · [View all 451 jobs →](jobs/2026-12-05.md)_
+_🔄 Updated daily · [View all 468 jobs →](jobs/2026-12-06.md)_
 <!-- LATEST-END -->
 
 ---
