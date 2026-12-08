@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-07 -->
-**Latest listings: [Monday, 2026-12-07](jobs/2026-12-07.md)** - 505 remote tech jobs
+<!-- auto-updated: 2026-12-08 -->
+**Latest listings: [Tuesday, 2026-12-08](jobs/2026-12-08.md)** - 520 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [AI Incubation & Platform Specialist](https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719) | Snowflake | AI / ML | RemoteOK |
+| [Product Designer - Integrations & Flow Studios](https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705) | Intermedia | Product & Design | RemoteOK |
+| [Senior Product Manager](https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704) | Intermedia | Product & Design | RemoteOK |
+| [Sr. Product Manager - AI Builder](https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703) | Intermedia | AI / ML | RemoteOK |
+| [Senior Software Engineer - Databases SRE | Gemany | Rem…](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691) | Grafana Labs | DevOps / Infra | RemoteOK |
+| [Staff AI Engineer - Grafana AI/ML | Sweden | Remote](https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682) | Grafana Labs | AI / ML | RemoteOK |
 | [Senior Security Engineer AI and Cloud](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681) | SimSpace Corporation | AI / ML | RemoteOK |
 | [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680) | BHG Financial | Engineering | RemoteOK |
 | [Quality Assurance Engineer (Enterprise Solutions)](https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679) | CFRA Research | QA / Testing | RemoteOK |
 | [Sr. Product Designer](https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678) | Tithely | Product & Design | RemoteOK |
-| [Data Scientist, Equity Research](https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676) | CFRA Research | AI / ML | RemoteOK |
-| [Staff DevOps Engineer](https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675) | ProphetX | DevOps / Infra | RemoteOK |
-| [Staff Software Engineer](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655) | AECOM | Engineering | RemoteOK |
-| [Senior Staff SRE, Architecture Engineering: Hosted Runn…](https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642) | GitLab | DevOps / Infra | RemoteOK |
-| [Site Reliability Engineer, Infrastructure Platforms (In…](https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641) | GitLab | DevOps / Infra | RemoteOK |
-| [Staff AI Engineer - Grafana AI/ML | Germany | Remote](https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639) | Grafana Labs | AI / ML | RemoteOK |
 
-_🔄 Updated daily · [View all 505 jobs →](jobs/2026-12-07.md)_
+_🔄 Updated daily · [View all 520 jobs →](jobs/2026-12-08.md)_
 <!-- LATEST-END -->
 
 ---
