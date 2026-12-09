@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-08 -->
-**Latest listings: [Tuesday, 2026-12-08](jobs/2026-12-08.md)** - 520 remote tech jobs
+<!-- auto-updated: 2026-12-09 -->
+**Latest listings: [Wednesday, 2026-12-09](jobs/2026-12-09.md)** - 547 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
-| [AI Incubation & Platform Specialist](https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719) | Snowflake | AI / ML | RemoteOK |
-| [Product Designer - Integrations & Flow Studios](https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705) | Intermedia | Product & Design | RemoteOK |
-| [Senior Product Manager](https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704) | Intermedia | Product & Design | RemoteOK |
-| [Sr. Product Manager - AI Builder](https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703) | Intermedia | AI / ML | RemoteOK |
-| [Senior Software Engineer - Databases SRE | Gemany | Rem…](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691) | Grafana Labs | DevOps / Infra | RemoteOK |
-| [Staff AI Engineer - Grafana AI/ML | Sweden | Remote](https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682) | Grafana Labs | AI / ML | RemoteOK |
-| [Senior Security Engineer AI and Cloud](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681) | SimSpace Corporation | AI / ML | RemoteOK |
-| [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680) | BHG Financial | Engineering | RemoteOK |
-| [Quality Assurance Engineer (Enterprise Solutions)](https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679) | CFRA Research | QA / Testing | RemoteOK |
-| [Sr. Product Designer](https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678) | Tithely | Product & Design | RemoteOK |
+| [Product Manager, Healthcare Platforms & Integrations](https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767) | Experian | Product & Design | RemoteOK |
+| [Platform Software Engineer - Staff/Principal](https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762) | Seeq | Engineering | RemoteOK |
+| [DevOps Engineer - Voice](https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759) | Intermedia | DevOps / Infra | RemoteOK |
+| [Team Lead, DevOps Engineer (Unite Services)](https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758) | Intermedia | DevOps / Infra | RemoteOK |
+| [DevOps Engineer (Deployment)](https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756) | Intermedia | DevOps / Infra | RemoteOK |
+| [Engineering Manager â Backend](https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748) | Jitterbit | Backend | RemoteOK |
+| [Strategic Solutions Engineer, East](https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745) | Glean | Engineering | RemoteOK |
+| [Senior Project Manager, Automation & AI Transformation](https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743) | Ensono | AI / ML | RemoteOK |
+| [Staff, Software Engineer (L4)](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740) | Twilio | Engineering | RemoteOK |
+| [Senior Solutions Engineer, Acquisition | West Coast | R…](https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739) | Grafana Labs | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 520 jobs →](jobs/2026-12-08.md)_
+_🔄 Updated daily · [View all 547 jobs →](jobs/2026-12-09.md)_
 <!-- LATEST-END -->
 
 ---
