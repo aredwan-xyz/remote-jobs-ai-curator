@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-09 -->
-**Latest listings: [Wednesday, 2026-12-09](jobs/2026-12-09.md)** - 547 remote tech jobs
+<!-- auto-updated: 2026-12-10 -->
+**Latest listings: [Thursday, 2026-12-10](jobs/2026-12-10.md)** - 535 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Product Solutions Engineer](https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825) | Oscilar | Engineering | RemoteOK |
+| [Senior Platform Engineer, Postgres Branching](https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822) | ClickHouse | DevOps / Infra | RemoteOK |
+| [QA Analyst - Sportsbook](https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811) | Hard Rock Digital | QA / Testing | RemoteOK |
+| [AI Research Engineer (Multi-Modal Agents)](https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810) | Tether Operations Limited | AI / ML | RemoteOK |
+| [Core Systems Automation Engineer](https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803) | Intermedia | QA / Testing | RemoteOK |
+| [Senior Pre-Sales Systems Engineer, Commercial - Richmon…](https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796) | Everpure | DevOps / Infra | RemoteOK |
 | [Product Manager, Healthcare Platforms & Integrations](https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767) | Experian | Product & Design | RemoteOK |
 | [Platform Software Engineer - Staff/Principal](https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762) | Seeq | Engineering | RemoteOK |
 | [DevOps Engineer - Voice](https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759) | Intermedia | DevOps / Infra | RemoteOK |
 | [Team Lead, DevOps Engineer (Unite Services)](https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758) | Intermedia | DevOps / Infra | RemoteOK |
-| [DevOps Engineer (Deployment)](https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756) | Intermedia | DevOps / Infra | RemoteOK |
-| [Engineering Manager â Backend](https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748) | Jitterbit | Backend | RemoteOK |
-| [Strategic Solutions Engineer, East](https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745) | Glean | Engineering | RemoteOK |
-| [Senior Project Manager, Automation & AI Transformation](https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743) | Ensono | AI / ML | RemoteOK |
-| [Staff, Software Engineer (L4)](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740) | Twilio | Engineering | RemoteOK |
-| [Senior Solutions Engineer, Acquisition | West Coast | R…](https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739) | Grafana Labs | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 547 jobs →](jobs/2026-12-09.md)_
+_🔄 Updated daily · [View all 535 jobs →](jobs/2026-12-10.md)_
 <!-- LATEST-END -->
 
 ---
