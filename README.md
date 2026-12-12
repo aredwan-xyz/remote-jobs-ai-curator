@@ -38,10 +38,11 @@
 
 <!-- LATEST-START -->
 <!-- auto-updated: 2026-12-12 -->
-**Latest listings: [Saturday, 2026-12-12](jobs/2026-12-12.md)** - 542 remote tech jobs
+**Latest listings: [Saturday, 2026-12-12](jobs/2026-12-12.md)** - 559 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Senior Software Engineer (Backend, C#/.NET)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880) | Climavision | Backend | RemoteOK |
 | [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) | The Nielsen Company | AI / ML | RemoteOK |
 | [Staff Software Engineer - Data Platform & Entity Resolu…](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839) | 6sense | Engineering | RemoteOK |
 | [Forward Deployed Product Manager New Verticals](https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826) | Midstream Health | Product & Design | RemoteOK |
@@ -51,9 +52,8 @@
 | [AI Research Engineer (Multi-Modal Agents)](https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810) | Tether Operations Limited | AI / ML | RemoteOK |
 | [Core Systems Automation Engineer](https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803) | Intermedia | QA / Testing | RemoteOK |
 | [Senior Pre-Sales Systems Engineer, Commercial - Richmon…](https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796) | Everpure | DevOps / Infra | RemoteOK |
-| [Product Manager, Healthcare Platforms & Integrations](https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767) | Experian | Product & Design | RemoteOK |
 
-_🔄 Updated daily · [View all 542 jobs →](jobs/2026-12-12.md)_
+_🔄 Updated daily · [View all 559 jobs →](jobs/2026-12-12.md)_
 <!-- LATEST-END -->
 
 ---
