@@ -37,11 +37,14 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-10 -->
-**Latest listings: [Thursday, 2026-12-10](jobs/2026-12-10.md)** - 535 remote tech jobs
+<!-- auto-updated: 2026-12-12 -->
+**Latest listings: [Saturday, 2026-12-12](jobs/2026-12-12.md)** - 542 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) | The Nielsen Company | AI / ML | RemoteOK |
+| [Staff Software Engineer - Data Platform & Entity Resolu…](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839) | 6sense | Engineering | RemoteOK |
+| [Forward Deployed Product Manager New Verticals](https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826) | Midstream Health | Product & Design | RemoteOK |
 | [Product Solutions Engineer](https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825) | Oscilar | Engineering | RemoteOK |
 | [Senior Platform Engineer, Postgres Branching](https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822) | ClickHouse | DevOps / Infra | RemoteOK |
 | [QA Analyst - Sportsbook](https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811) | Hard Rock Digital | QA / Testing | RemoteOK |
@@ -49,11 +52,8 @@
 | [Core Systems Automation Engineer](https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803) | Intermedia | QA / Testing | RemoteOK |
 | [Senior Pre-Sales Systems Engineer, Commercial - Richmon…](https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796) | Everpure | DevOps / Infra | RemoteOK |
 | [Product Manager, Healthcare Platforms & Integrations](https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767) | Experian | Product & Design | RemoteOK |
-| [Platform Software Engineer - Staff/Principal](https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762) | Seeq | Engineering | RemoteOK |
-| [DevOps Engineer - Voice](https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759) | Intermedia | DevOps / Infra | RemoteOK |
-| [Team Lead, DevOps Engineer (Unite Services)](https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758) | Intermedia | DevOps / Infra | RemoteOK |
 
-_🔄 Updated daily · [View all 535 jobs →](jobs/2026-12-10.md)_
+_🔄 Updated daily · [View all 542 jobs →](jobs/2026-12-12.md)_
 <!-- LATEST-END -->
 
 ---
