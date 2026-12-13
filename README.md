@@ -37,11 +37,12 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-12 -->
-**Latest listings: [Saturday, 2026-12-12](jobs/2026-12-12.md)** - 559 remote tech jobs
+<!-- auto-updated: 2026-12-13 -->
+**Latest listings: [Sunday, 2026-12-13](jobs/2026-12-13.md)** - 557 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Staff Software Engineer, Blockchain](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896) | Paxos | Engineering | RemoteOK |
 | [Senior Software Engineer (Backend, C#/.NET)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880) | Climavision | Backend | RemoteOK |
 | [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) | The Nielsen Company | AI / ML | RemoteOK |
 | [Staff Software Engineer - Data Platform & Entity Resolu…](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839) | 6sense | Engineering | RemoteOK |
@@ -51,9 +52,8 @@
 | [QA Analyst - Sportsbook](https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811) | Hard Rock Digital | QA / Testing | RemoteOK |
 | [AI Research Engineer (Multi-Modal Agents)](https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810) | Tether Operations Limited | AI / ML | RemoteOK |
 | [Core Systems Automation Engineer](https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803) | Intermedia | QA / Testing | RemoteOK |
-| [Senior Pre-Sales Systems Engineer, Commercial - Richmon…](https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796) | Everpure | DevOps / Infra | RemoteOK |
 
-_🔄 Updated daily · [View all 559 jobs →](jobs/2026-12-12.md)_
+_🔄 Updated daily · [View all 557 jobs →](jobs/2026-12-13.md)_
 <!-- LATEST-END -->
 
 ---
