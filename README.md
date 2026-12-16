@@ -38,22 +38,22 @@
 
 <!-- LATEST-START -->
 <!-- auto-updated: 2026-12-16 -->
-**Latest listings: [Wednesday, 2026-12-16](jobs/2026-12-16.md)** - 519 remote tech jobs
+**Latest listings: [Wednesday, 2026-12-16](jobs/2026-12-16.md)** - 534 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Staff Engineer AI Native Commerce](https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015) | Reign | AI / ML | RemoteOK |
+| [Senior Applied Research Scientist â Computational Geo…](https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992) | NVIDIA | AI / ML | RemoteOK |
+| [Hefty (WoW Forever) â Artist / Graphic Designer](https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982) | GAMURS Group | Product & Design | RemoteOK |
+| [Staff Product Designer, AI Agents](https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976) | Oscilar | AI / ML | RemoteOK |
+| [Engineering - Internal AI Transformation](https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974) | ElevenLabs | AI / ML | RemoteOK |
 | [Safety Engineer (Backend Leaning)](https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972) | ElevenLabs | Backend | RemoteOK |
 | [Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963) | agiloft | Product & Design | RemoteOK |
-| [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958) | ElevenLabs | Frontend | RemoteOK |
 | [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | DevOps / Infra | RemoteOK |
 | [AI Software Engineer](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) | Ensono | AI / ML | RemoteOK |
 | [Staff Backend Engineer, SF Extensibility and Ecosystem](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909) | GitLab | Backend | RemoteOK |
-| [Staff Backend Engineer, Unified Search and Query API](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907) | GitLab | Backend | RemoteOK |
-| [Senior Backend Engineer, GitLab Orbit](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905) | GitLab | Backend | RemoteOK |
-| [Senior IT Systems Engineer](https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904) | Pantheon Systems, Inc | DevOps / Infra | RemoteOK |
-| [Staff Software Engineer, Blockchain](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896) | Paxos | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 519 jobs →](jobs/2026-12-16.md)_
+_🔄 Updated daily · [View all 534 jobs →](jobs/2026-12-16.md)_
 <!-- LATEST-END -->
 
 ---
