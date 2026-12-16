@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-15 -->
-**Latest listings: [Tuesday, 2026-12-15](jobs/2026-12-15.md)** - 542 remote tech jobs
+<!-- auto-updated: 2026-12-16 -->
+**Latest listings: [Wednesday, 2026-12-16](jobs/2026-12-16.md)** - 519 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Safety Engineer (Backend Leaning)](https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972) | ElevenLabs | Backend | RemoteOK |
+| [Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963) | agiloft | Product & Design | RemoteOK |
+| [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958) | ElevenLabs | Frontend | RemoteOK |
+| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | DevOps / Infra | RemoteOK |
 | [AI Software Engineer](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) | Ensono | AI / ML | RemoteOK |
 | [Staff Backend Engineer, SF Extensibility and Ecosystem](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909) | GitLab | Backend | RemoteOK |
 | [Staff Backend Engineer, Unified Search and Query API](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907) | GitLab | Backend | RemoteOK |
 | [Senior Backend Engineer, GitLab Orbit](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905) | GitLab | Backend | RemoteOK |
 | [Senior IT Systems Engineer](https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904) | Pantheon Systems, Inc | DevOps / Infra | RemoteOK |
 | [Staff Software Engineer, Blockchain](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896) | Paxos | Engineering | RemoteOK |
-| [Senior Software Engineer (Backend, C#/.NET)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880) | Climavision | Backend | RemoteOK |
-| [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) | The Nielsen Company | AI / ML | RemoteOK |
-| [Staff Software Engineer - Data Platform & Entity Resolu…](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839) | 6sense | Engineering | RemoteOK |
-| [Forward Deployed Product Manager New Verticals](https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826) | Midstream Health | Product & Design | RemoteOK |
 
-_🔄 Updated daily · [View all 542 jobs →](jobs/2026-12-15.md)_
+_🔄 Updated daily · [View all 519 jobs →](jobs/2026-12-16.md)_
 <!-- LATEST-END -->
 
 ---
