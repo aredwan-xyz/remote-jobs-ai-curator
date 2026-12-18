@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-17 -->
-**Latest listings: [Thursday, 2026-12-17](jobs/2026-12-17.md)** - 519 remote tech jobs
+<!-- auto-updated: 2026-12-18 -->
+**Latest listings: [Friday, 2026-12-18](jobs/2026-12-18.md)** - 497 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [AI Business Architect -Global Performance Solutions](https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100) | Guidewire | AI / ML | RemoteOK |
+| [Staff Software Engineer, Full Stack](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093) | NVIDIA | Full-Stack | RemoteOK |
+| [SDE II Frontend (Contract)](https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086) | Netomi | Frontend | RemoteOK |
+| [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Engineering | RemoteOK |
+| [Senior Frontend Engineer (React](https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081) | FinStrat Management | Frontend | RemoteOK |
 | [Staff Engineer AI Native Commerce](https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015) | Reign | AI / ML | RemoteOK |
 | [Senior Applied Research Scientist â Computational Geo…](https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992) | NVIDIA | AI / ML | RemoteOK |
 | [Hefty (WoW Forever) â Artist / Graphic Designer](https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982) | GAMURS Group | Product & Design | RemoteOK |
 | [Staff Product Designer, AI Agents](https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976) | Oscilar | AI / ML | RemoteOK |
 | [Safety Engineer (Backend Leaning)](https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972) | ElevenLabs | Backend | RemoteOK |
-| [Product Owner, Integrations](https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963) | agiloft | Product & Design | RemoteOK |
-| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | DevOps / Infra | RemoteOK |
-| [AI Software Engineer](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) | Ensono | AI / ML | RemoteOK |
-| [Staff Backend Engineer, SF Extensibility and Ecosystem](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909) | GitLab | Backend | RemoteOK |
-| [Staff Backend Engineer, Unified Search and Query API](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907) | GitLab | Backend | RemoteOK |
 
-_🔄 Updated daily · [View all 519 jobs →](jobs/2026-12-17.md)_
+_🔄 Updated daily · [View all 497 jobs →](jobs/2026-12-18.md)_
 <!-- LATEST-END -->
 
 ---
