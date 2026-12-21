@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-20 -->
-**Latest listings: [Sunday, 2026-12-20](jobs/2026-12-20.md)** - 484 remote tech jobs
+<!-- auto-updated: 2026-12-21 -->
+**Latest listings: [Monday, 2026-12-21](jobs/2026-12-21.md)** - 491 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Senior Product Manager - Financials](https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341) | Buildertrend | Product & Design | RemoteOK |
+| [Senior Manager, Product Design - AI](https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332) | Buildertrend | AI / ML | RemoteOK |
+| [Senior Full-Stack Software Engineer, Storage Management…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306) | NVIDIA | Full-Stack | RemoteOK |
+| [Backend Engineer III, User Safety](https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298) | Reddit | Backend | RemoteOK |
+| [Staff Backend Engineer (Python), AI Platform: Evaluatio…](https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294) | GitLab | AI / ML | RemoteOK |
 | [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | DevOps / Infra | RemoteOK |
 | [Principal Security Engineer â Threat Detection & Resp…](https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278) | CDW | Security | RemoteOK |
 | [Software Engineer III - AI SDLC Engineer (Remote)](https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276) | CrowdStrike | AI / ML | RemoteOK |
 | [AI Solutions Specialist Editor](https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269) | Thomson Reuters | AI / ML | RemoteOK |
 | [Product Manager](https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266) | Super Dispatch | Product & Design | RemoteOK |
-| [Full Stack Engineer III - Infrastructure team (Remote)](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237) | CrowdStrike | Full-Stack | RemoteOK |
-| [Senior Full Stack Software Engineer (C#/.NET and Angula…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236) | Motorola Solutions | Full-Stack | RemoteOK |
-| [Director of AI Operations](https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215) | AppGate Cybersecurity, Inc. | AI / ML | RemoteOK |
-| [Senior Manager, AI-Enabled Operations](https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157) | Tilt | AI / ML | RemoteOK |
-| [Senior Backend Engineer (Python), AI Platform: AI Model…](https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129) | GitLab | AI / ML | RemoteOK |
 
-_🔄 Updated daily · [View all 484 jobs →](jobs/2026-12-20.md)_
+_🔄 Updated daily · [View all 491 jobs →](jobs/2026-12-21.md)_
 <!-- LATEST-END -->
 
 ---
