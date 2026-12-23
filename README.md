@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-22 -->
-**Latest listings: [Tuesday, 2026-12-22](jobs/2026-12-22.md)** - 473 remote tech jobs
+<!-- auto-updated: 2026-12-23 -->
+**Latest listings: [Wednesday, 2026-12-23](jobs/2026-12-23.md)** - 460 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
-| [Senior Product Manager, Workforce Management & Staff Co…](https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361) | Hi Rasmus | Product & Design | RemoteOK |
-| [Sr. Automation QA Engineer](https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357) | Thomson Reuters | QA / Testing | RemoteOK |
-| [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354) | NVIDIA | Security | RemoteOK |
-| [Sr. Director, Technical Program Management - AI Systems…](https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352) | CrowdStrike | AI / ML | RemoteOK |
-| [Full Stack Engineer II - Infrastructure Team (Remote)](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350) | CrowdStrike | Full-Stack | RemoteOK |
-| [Senior UX Designer, Marketing](https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348) | GitLab | Product & Design | RemoteOK |
-| [Sr. Machine Learning Scientist (R14403)](https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344) | Oportun | AI / ML | RemoteOK |
-| [Senior Product Manager - Financials](https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341) | Buildertrend | Product & Design | RemoteOK |
-| [Senior Manager, Product Design - AI](https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332) | Buildertrend | AI / ML | RemoteOK |
-| [Senior Full-Stack Software Engineer, Storage Management…](https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306) | NVIDIA | Full-Stack | RemoteOK |
+| [Principal Product Manager, AI Systems (Remote)](https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401) | CrowdStrike | AI / ML | RemoteOK |
+| [Sr. Data Scientist II, Applied AI/ML (Remote)](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400) | CrowdStrike | AI / ML | RemoteOK |
+| [Senior Product Manager, Ads Ranking](https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397) | Reddit | Product & Design | RemoteOK |
+| [Staff Software Engineer (Go), Security Platform: Secret…](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392) | GitLab | Engineering | RemoteOK |
+| [Staff Software Engineer - Procurement Integrations](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391) | agiloft | Engineering | RemoteOK |
+| [Senior UX Researcher](https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387) | Blink UX | Product & Design | RemoteOK |
+| [Senior Product Manager, Clinical Quality](https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383) | Reveleer | Product & Design | RemoteOK |
+| [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | DevOps / Infra | RemoteOK |
+| [Senior Product Manager, Integrations](https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371) | AppGate Cybersecurity, Inc. | Product & Design | RemoteOK |
+| [Frontend Engineer](https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369) | Airalo | Frontend | RemoteOK |
 
-_🔄 Updated daily · [View all 473 jobs →](jobs/2026-12-22.md)_
+_🔄 Updated daily · [View all 460 jobs →](jobs/2026-12-23.md)_
 <!-- LATEST-END -->
 
 ---

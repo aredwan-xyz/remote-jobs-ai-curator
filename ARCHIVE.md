@@ -2,6 +2,7 @@
 
 | Date | Jobs |
 |------|------|
+| 2026-12-23 | [View listings](jobs/2026-12-23.md) |
 | 2026-12-22 | [View listings](jobs/2026-12-22.md) |
 | 2026-12-21 | [View listings](jobs/2026-12-21.md) |
 | 2026-12-20 | [View listings](jobs/2026-12-20.md) |
