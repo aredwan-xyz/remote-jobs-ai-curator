@@ -37,8 +37,8 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-25 -->
-**Latest listings: [Friday, 2026-12-25](jobs/2026-12-25.md)** - 444 remote tech jobs
+<!-- auto-updated: 2026-12-26 -->
+**Latest listings: [Saturday, 2026-12-26](jobs/2026-12-26.md)** - 445 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
@@ -53,7 +53,7 @@
 | [Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441) | agiloft | Backend | RemoteOK |
 | [Solutions Engineer Management (India, Bangalore, Remote…](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 444 jobs →](jobs/2026-12-25.md)_
+_🔄 Updated daily · [View all 445 jobs →](jobs/2026-12-26.md)_
 <!-- LATEST-END -->
 
 ---
