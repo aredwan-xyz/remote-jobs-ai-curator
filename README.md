@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-26 -->
-**Latest listings: [Saturday, 2026-12-26](jobs/2026-12-26.md)** - 445 remote tech jobs
+<!-- auto-updated: 2026-12-27 -->
+**Latest listings: [Sunday, 2026-12-27](jobs/2026-12-27.md)** - 432 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Professional Services Technical Operations Engineer- Ag…](https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534) | CrowdStrike | AI / ML | RemoteOK |
+| [Staff Machine Learning Scientist (R14406)](https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531) | Oportun | AI / ML | RemoteOK |
+| [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Full-Stack | RemoteOK |
+| [Program Manager, Customer Data & AI Enablement](https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529) | Thomson Reuters | AI / ML | RemoteOK |
 | [AI/ML Engineer](https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508) | Solvative | AI / ML | RemoteOK |
 | [CUDA Python Technical Product Manager](https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507) | NVIDIA | Product & Design | RemoteOK |
 | [Senior Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489) | Think Ahead | Security | RemoteOK |
 | [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484) | eBay | Security | RemoteOK |
 | [Principal Solutions Engineer, Amazon Connect](https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476) | CDW | Engineering | RemoteOK |
 | [VP, AI Safety](https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454) | CrowdStrike | AI / ML | RemoteOK |
-| [Principal Software Engineer Cloud Networking](https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450) | Vultr | Engineering | RemoteOK |
-| [Senior Staff Software Engineer (R14418)](https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447) | Oportun | Engineering | RemoteOK |
-| [Staff Software Engineer - Backend](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441) | agiloft | Backend | RemoteOK |
-| [Solutions Engineer Management (India, Bangalore, Remote…](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Engineering | RemoteOK |
 
-_🔄 Updated daily · [View all 445 jobs →](jobs/2026-12-26.md)_
+_🔄 Updated daily · [View all 432 jobs →](jobs/2026-12-27.md)_
 <!-- LATEST-END -->
 
 ---
