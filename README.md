@@ -37,8 +37,8 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-27 -->
-**Latest listings: [Sunday, 2026-12-27](jobs/2026-12-27.md)** - 432 remote tech jobs
+<!-- auto-updated: 2026-12-28 -->
+**Latest listings: [Monday, 2026-12-28](jobs/2026-12-28.md)** - 422 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
@@ -53,7 +53,7 @@
 | [Principal Solutions Engineer, Amazon Connect](https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476) | CDW | Engineering | RemoteOK |
 | [VP, AI Safety](https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454) | CrowdStrike | AI / ML | RemoteOK |
 
-_🔄 Updated daily · [View all 432 jobs →](jobs/2026-12-27.md)_
+_🔄 Updated daily · [View all 422 jobs →](jobs/2026-12-28.md)_
 <!-- LATEST-END -->
 
 ---
