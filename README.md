@@ -37,23 +37,23 @@
 ## 🔴 Latest Listings
 
 <!-- LATEST-START -->
-<!-- auto-updated: 2026-12-30 -->
-**Latest listings: [Wednesday, 2026-12-30](jobs/2026-12-30.md)** - 395 remote tech jobs
+<!-- auto-updated: 2026-12-31 -->
+**Latest listings: [Thursday, 2026-12-31](jobs/2026-12-31.md)** - 379 remote tech jobs
 
 | Role | Company | Category | Source |
 |------|---------|----------|--------|
+| [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Engineering | RemoteOK |
+| [Staff DevOps Eng](https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577) | Ad Hoc | DevOps / Infra | RemoteOK |
+| [Senior Software Engineer - Distributed Systems Engineer…](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576) | NVIDIA | DevOps / Infra | RemoteOK |
+| [System Software Engineer](https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573) | NVIDIA | Engineering | RemoteOK |
 | [Product Manager - AI Inference & Model Serving](https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563) | Mirantis | AI / ML | RemoteOK |
 | [Product Manager, AI Inference Infrastructure](https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562) | Mirantis | AI / ML | RemoteOK |
 | [Cloud Services Software Engineer](https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558) | NVIDIA | Engineering | RemoteOK |
 | [Senior Director of Engineering, Security Solutions (AI-…](https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541) | PDI Technologies | AI / ML | RemoteOK |
 | [Professional Services Technical Operations Engineer- Ag…](https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534) | CrowdStrike | AI / ML | RemoteOK |
 | [Staff Machine Learning Scientist (R14406)](https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531) | Oportun | AI / ML | RemoteOK |
-| [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Full-Stack | RemoteOK |
-| [AI/ML Engineer](https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508) | Solvative | AI / ML | RemoteOK |
-| [CUDA Python Technical Product Manager](https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507) | NVIDIA | Product & Design | RemoteOK |
-| [Senior Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489) | Think Ahead | Security | RemoteOK |
 
-_🔄 Updated daily · [View all 395 jobs →](jobs/2026-12-30.md)_
+_🔄 Updated daily · [View all 379 jobs →](jobs/2026-12-31.md)_
 <!-- LATEST-END -->
 
 ---
